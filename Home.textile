@@ -1,10 +1,10 @@
 # Meridian.js
 ### (the encounter for DOM)
 
-This application, converts HTML elements to javascript 'Member' objects.
+It's helps for the web development.
 
 ***
-
+This application, converts HTML elements to javascript 'Member' objects.
 Its possible to create or use HTML nodes in webpages, simply and dynamically, with this
 process.
 
