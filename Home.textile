@@ -1,0 +1,27 @@
+# Meridian.js
+### (the encounter for DOM)
+
+This application, converts HTML elements to javascript 'Member' objects.
+
+***
+
+Its possible to create or use HTML nodes in webpages, simply and dynamically, with this
+process.
+
+In the webpage, if we want, every elements in a document has ordered to an javascript objects that called 'Memebers', which the users can fully control and setup. An Memeber object contains the html node, it's an advantage for so
+*  manipulate node fast, and quickly,
+*  immediate access node and has attributes,
+*  set new attributes, styiling etc. 
+from js. 
+
+
+
+
+
+
+
+
+
+
+
+
