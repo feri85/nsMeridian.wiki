@@ -1,7 +1,7 @@
 # Meridian.js
 ### (the encounter for DOM)
 
-It's helps for the web development.
+This helps for the web development.
 
 ***
 This application, converts HTML elements to javascript 'Member' objects.
